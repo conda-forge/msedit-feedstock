@@ -1,5 +1,5 @@
 context:
-  version: "2.0.0"
+  version: "2.1.0"
 
 package:
   name: msedit
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/microsoft/edit/archive/v${{ version }}.tar.gz
-  sha256: f35da309c5f3d92b10e5c4b2267e4d5e29d809b2aa460e80326b11f7feba72a5
+  sha256: fc67be6f84c0fbc864610195ed8c96f806cc47836edfd0e1205a743fc7ecbd3c
 
 build:
   number: 0
